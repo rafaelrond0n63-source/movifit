@@ -1,115 +1,13 @@
 <!doctype html>
-<html lang="pt-BR" translate="no">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="google" content="notranslate" />
-    <meta http-equiv="Content-Language" content="pt-BR" />
-    <title>MoviFit — Biblioteca de Exercícios Animados a partir de R$10</title>
-    <meta name="description" content="MoviFit: biblioteca de exercícios animados para mostrar o movimento ao seu aluno em segundos. Comece com 400 GIFs por R$10, pagamento único." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="MoviFit — Biblioteca de Exercícios Animados" />
-    <meta property="og:description" content="Mostre o movimento em segundos com uma biblioteca de exercícios animados pronta para consultar no celular." />
-    <meta property="og:url" content="https://movifit.site/" />
-    <meta property="og:image" content="https://movifit.site/assets/mockup-movifit.webp" />
-    <meta property="og:locale" content="pt_BR" />
-    <link rel="canonical" href="https://movifit.site/" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-
-    <!-- NexoFy UTM · Meta Pixel · NexoFy · Microsoft Clarity (iguais aos da versão anterior do movifit.site) -->
-<script>
-(function(){
-  var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','src','sck','fbclid','gclid','ttclid'];
-  var S='nexofy_utm',TTL=2592000000;
-  function save(o){
-    try{localStorage.setItem(S,JSON.stringify({t:Date.now(),v:o}))}catch(e){}
-    try{document.cookie=S+'='+encodeURIComponent(JSON.stringify(o))+';path=/;max-age=2592000;SameSite=Lax'}catch(e){}
-  }
-  function read(){
-    try{var r=JSON.parse(localStorage.getItem(S)||'null');if(r&&r.v&&Date.now()-r.t<TTL)return r.v}catch(e){}
-    var m=document.cookie.match('(?:^|; )'+S+'=([^;]*)');
-    if(m){try{return JSON.parse(decodeURIComponent(m[1]))}catch(e){}}
-    return {};
-  }
-  function fromUrl(){
-    var q=new URLSearchParams(location.search),o={};
-    K.forEach(function(k){var v=q.get(k);if(v)o[k]=v});
-    return o;
-  }
-  var incoming=fromUrl();
-  var data=Object.keys(incoming).length?incoming:read();
-  if(Object.keys(incoming).length)save(incoming);
-  window.nexofyUtm=data;
-  if(!Object.keys(data).length)return;
-  function link(a){
-    var h=a.getAttribute('href');
-    if(!h||/^(#|mailto:|tel:|javascript:)/i.test(h))return;
-    var u;try{u=new URL(h,location.href)}catch(e){return}
-    if(u.protocol!=='http:'&&u.protocol!=='https:')return;
-    var changed=false;
-    K.forEach(function(k){if(data[k]&&!u.searchParams.get(k)){u.searchParams.set(k,data[k]);changed=true}});
-    if(changed)a.setAttribute('href',u.toString());
-  }
-  function form(f){
-    if(f.getAttribute('data-nexofy'))return;
-    f.setAttribute('data-nexofy','1');
-    K.forEach(function(k){
-      if(!data[k]||f.querySelector('[name="'+k+'"]'))return;
-      var i=document.createElement('input');i.type='hidden';i.name=k;i.value=data[k];f.appendChild(i);
-    });
-  }
-  function apply(){
-    var a=document.getElementsByTagName('a');for(var i=0;i<a.length;i++)link(a[i]);
-    var f=document.getElementsByTagName('form');for(var j=0;j<f.length;j++)form(f[j]);
-  }
-  apply();
-  document.addEventListener('DOMContentLoaded',apply);
-  document.addEventListener('click',function(e){
-    var t=e.target;
-    while(t&&t.tagName!=='A')t=t.parentElement;
-    if(t)link(t);
-  },true);
-  if(window.MutationObserver)new MutationObserver(apply).observe(document.documentElement,{childList:true,subtree:true});
-})();
-</script>
-<!-- Meta Pixel · NexoFy -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '962312923480655');
-  fbq('init', '4729534163946886');
-  fbq('init', '1700397235430113');
-  fbq('init', '2203261550301817');
-  fbq('init', '1179250401104627');
-</script>
-<script src="https://appnexofy.com.br/nexofy.js"
-        data-public-key="cmvbc9l540055l007mvzv244u"
-        data-auto-page-view="true"></script>
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yz5kveo5u7");
-</script>
-    <script type="module" crossorigin src="/assets/index-hVj6T__t.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C_V-6utw.css">
-  </head>
-
-  <body>
-    <!-- noscript do Meta Pixel: fica no início do body porque o Vite não aceita <img> dentro de <noscript> no head -->
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=962312923480655&ev=PageView&noscript=1"/><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4729534163946886&ev=PageView&noscript=1"/><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1700397235430113&ev=PageView&noscript=1"/><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2203261550301817&ev=PageView&noscript=1"/><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1179250401104627&ev=PageView&noscript=1"/></noscript>
-    <div id="root"></div>
-  </body>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MoviFit</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1b3d;color:#fff;font-family:-apple-system,Segoe UI,Roboto,sans-serif;padding:24px;box-sizing:border-box;text-align:center}
+.box{max-width:460px}h1{font-size:2rem;margin:0 0 12px}p{color:#c9d3f0;line-height:1.6;margin:0 0 10px}
+</style>
+</head>
+<body><div class="box"><h1>MoviFit</h1><p>As vendas do MoviFit estão encerradas no momento.</p><p>Se você já comprou e precisa de ajuda, fale com o suporte pelo e-mail informado na sua compra.</p></div></body>
 </html>
